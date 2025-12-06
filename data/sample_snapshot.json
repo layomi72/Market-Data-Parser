@@ -1,0 +1,19 @@
+{
+  "symbol": "AAPL",
+  "timestamp": "2023-01-01T10:00:00",
+  "bids": [
+    {"price": 150.0, "quantity": 1000},
+    {"price": 149.9, "quantity": 500},
+    {"price": 149.8, "quantity": 750},
+    {"price": 149.7, "quantity": 300},
+    {"price": 149.6, "quantity": 600}
+  ],
+  "asks": [
+    {"price": 150.1, "quantity": 800},
+    {"price": 150.2, "quantity": 600},
+    {"price": 150.3, "quantity": 900},
+    {"price": 150.4, "quantity": 400},
+    {"price": 150.5, "quantity": 500}
+  ]
+}
+
